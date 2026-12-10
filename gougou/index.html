@@ -37,7 +37,7 @@
   h1{font-size:1.28rem;font-weight:700;margin-top:22px;text-align:center;color:var(--ink);}
   .artist{font-family:var(--mono);font-size:1.35rem;color:var(--brass-deep);margin-top:4px;letter-spacing:3px;}
   .tag{color:var(--ink-soft);font-size:.86rem;margin-top:12px;text-align:center;max-width:280px;}
-  .links{width:100%;margin-top:24px;display:flex;flex-direction:column;gap:11px;}
+  .links{width:100%;margin-top:10px;display:flex;flex-direction:column;gap:11px;}
   a.btn{display:flex;align-items:center;gap:13px;width:100%;padding:13px 15px;
     background:var(--paper);color:var(--ink);text-decoration:none;
     font-family:var(--mono);font-size:1.4rem;line-height:1;letter-spacing:1px;
@@ -52,15 +52,15 @@
   .adminlink:hover{color:var(--ink-mute);opacity:1;}
 </style>
 <style>
-.walk-strip{position:relative;height:210px;margin:18px auto 0;width:100%;max-width:520px;overflow:hidden;pointer-events:none}
-.walker{position:absolute;bottom:0;width:126px;height:200px;background-size:252px 200px;background-repeat:no-repeat;opacity:.55;
+.walk-strip{position:relative;height:124px;margin:14px auto 0;width:100%;max-width:520px;overflow:hidden;pointer-events:none}
+.walker{position:absolute;bottom:0;width:76px;height:120px;background-size:152px 120px;background-repeat:no-repeat;opacity:.55;
   animation:step .7s steps(1) infinite, bob .35s ease-in-out infinite alternate}
 .walker.h{background-image:url(walk-hao.png);animation-name:step,bob,goR;animation-duration:.7s,.35s,14s;animation-timing-function:steps(1),ease-in-out,linear;animation-direction:normal,alternate,normal;animation-iteration-count:infinite}
-.walker.j{background-image:url(walk-jimmy.png);animation-name:step,bobJ,goR;animation-delay:-.35s,-.2s,-10s;animation-duration:.7s,.35s,14s;animation-timing-function:steps(1),ease-in-out,linear;animation-direction:normal,alternate,normal;animation-iteration-count:infinite}
-@keyframes step{0%{background-position:0 0}50%{background-position:-126px 0}}
+.walker.j{background-image:url(walk-jimmy.png);animation-name:step,bobJ,goR;animation-delay:-.35s,-.2s,-9s;animation-duration:.7s,.35s,14s;animation-timing-function:steps(1),ease-in-out,linear;animation-direction:normal,alternate,normal;animation-iteration-count:infinite}
+@keyframes step{0%{background-position:0 0}50%{background-position:-76px 0}}
 @keyframes bob{from{margin-bottom:0}to{margin-bottom:4px}}
 @keyframes bobJ{from{margin-bottom:0}to{margin-bottom:4px}}
-@keyframes goR{from{left:-130px}to{left:calc(100% + 10px)}}
+@keyframes goR{from{left:-80px}to{left:calc(100% + 10px)}}
 @keyframes goL{from{left:calc(100% + 10px)}to{left:-130px}}
 @media (prefers-reduced-motion:reduce){.walker{animation:none}}
 </style>
@@ -73,9 +73,9 @@
       <h1 id="title">　</h1>
       <div class="artist" id="artist">　</div>
       <div class="tag" id="tag">　</div>
+      <div class="walk-strip"><div class="walker h"></div><div class="walker j"></div></div>
       <div class="links" id="links"></div>
     </div>
-    <div class="walk-strip"><div class="walker h"></div><div class="walker j"></div></div>
     <div class="foot" id="foot">　</div>
     <a class="adminlink" href="admin.html">系統登入</a>
   </div>
