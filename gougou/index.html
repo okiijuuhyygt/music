@@ -64,6 +64,21 @@
 @keyframes goL{from{left:calc(100% + 10px)}to{left:-130px}}
 @media (prefers-reduced-motion:reduce){.walker{animation:none}}
 </style>
+<style>
+/* 2026-12-10 耗耗：iPhone Pro 一打開不用滑就看到四顆按鈕（只縮封面／歌名／間距，人不動） */
+@media (max-width:480px){
+  body{padding:14px 14px 30px}
+  .panel{padding:16px 16px 18px}
+  .cover{width:36%;max-width:150px;margin-top:12px}
+  h1{font-size:1.08rem;margin-top:10px}
+  .artist{font-size:1.05rem;margin-top:0;letter-spacing:2px}
+  .tag{font-size:.8rem;margin-top:4px}
+  .walk-strip{margin-top:4px}
+  .links{margin-top:6px;gap:9px}
+  a.btn{padding:10px 13px;font-size:1.2rem}
+  .ico{width:26px;height:26px;flex:0 0 26px;font-size:13px}
+}
+</style>
 </head>
 <body>
   <div class="wrap">
