@@ -51,6 +51,19 @@
   .adminlink{margin-top:12px;font-family:var(--pixel-en);font-size:9px;letter-spacing:1px;color:var(--paper-edge);opacity:.55;text-decoration:none;}
   .adminlink:hover{color:var(--ink-mute);opacity:1;}
 </style>
+<style>
+.walk-strip{position:relative;height:210px;margin:18px auto 0;width:100%;max-width:520px;overflow:hidden;pointer-events:none}
+.walker{position:absolute;bottom:0;width:126px;height:200px;background-size:252px 200px;background-repeat:no-repeat;opacity:.55;
+  animation:step .7s steps(1) infinite, bob .35s ease-in-out infinite alternate}
+.walker.h{background-image:url(walk-hao.png);animation-name:step,bob,goR;animation-duration:.7s,.35s,14s;animation-timing-function:steps(1),ease-in-out,linear;animation-direction:normal,alternate,normal;animation-iteration-count:infinite}
+.walker.j{background-image:url(walk-jimmy.png);animation-name:step,bobJ,goR;animation-delay:-.35s,-.2s,-10s;animation-duration:.7s,.35s,14s;animation-timing-function:steps(1),ease-in-out,linear;animation-direction:normal,alternate,normal;animation-iteration-count:infinite}
+@keyframes step{0%{background-position:0 0}50%{background-position:-126px 0}}
+@keyframes bob{from{margin-bottom:0}to{margin-bottom:4px}}
+@keyframes bobJ{from{margin-bottom:0}to{margin-bottom:4px}}
+@keyframes goR{from{left:-130px}to{left:calc(100% + 10px)}}
+@keyframes goL{from{left:calc(100% + 10px)}to{left:-130px}}
+@media (prefers-reduced-motion:reduce){.walker{animation:none}}
+</style>
 </head>
 <body>
   <div class="wrap">
@@ -62,6 +75,7 @@
       <div class="tag" id="tag">　</div>
       <div class="links" id="links"></div>
     </div>
+    <div class="walk-strip"><div class="walker h"></div><div class="walker j"></div></div>
     <div class="foot" id="foot">　</div>
     <a class="adminlink" href="admin.html">系統登入</a>
   </div>
